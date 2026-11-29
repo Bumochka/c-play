@@ -272,6 +272,41 @@ h1, h2, h3, .logo {
     margin-bottom: 8px;
 }
 
+.page-subtitle {
+    color: var(--muted);
+    margin-bottom: 20px;
+}
+
+.filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 30px;
+}
+
+.filter-btn {
+    background: var(--white);
+    color: var(--text);
+    font-family: 'Nunito', Arial, sans-serif;
+    font-weight: 700;
+    font-size: 15px;
+    border: 2px solid #FBDDE9;
+    border-radius: 20px;
+    padding: 8px 20px;
+    cursor: pointer;
+    transition: background 0.2s, color 0.2s, border-color 0.2s;
+}
+
+.filter-btn:hover {
+    border-color: var(--pink-dark);
+}
+
+.filter-btn.active {
+    background: var(--pink-dark);
+    border-color: var(--pink-dark);
+    color: var(--white);
+}
+
 .footer {
     background: #FBE1EC;
     margin-top: 30px;
